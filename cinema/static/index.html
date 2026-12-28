@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FormFlux · Symphony of Six (3D Cinema)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <h2>FormFlux Cinema</h2>
+    <p>Assembling all six 3D worlds into one frame…</p>
+  </div>
+
+  <div id="flash" class="flash" aria-hidden="true"></div>
+  <div class="letterbox top" aria-hidden="true"></div>
+  <div class="letterbox bottom" aria-hidden="true"></div>
+
+  <header class="brand">
+    <strong>FormFlux</strong> &middot; All 6 in One Frame
+  </header>
+
+  <nav class="vfx-bar" aria-label="Cinema and VFX controls">
+    <button id="modeBtn" class="active" title="Toggle Cinema/Free Camera (C)">Cinema Cam</button>
+    <button id="playBtn" class="active" title="Play/Pause (Space)">Playing</button>
+    <button id="replayBtn" title="Replay Fire & Lightning Intro (R)">Replay Intro</button>
+    <button id="fireBtn" class="active">Fire</button>
+    <button id="boltBtn" class="active">Lightning</button>
+    <button id="snowBtn" class="active">Snow &amp; Petals</button>
+    <button id="barsBtn" class="active" title="Toggle Letterbox Bars (L)">Letterbox</button>
+  </nav>
+
+  <section id="caption" class="caption" aria-live="polite">
+    <div id="capSub" class="caption-sub">Act I</div>
+    <div id="capMain" class="caption-main">Symphony of Six</div>
+  </section>
+
+  <canvas id="gl"></canvas>
+
+  <footer class="cinema-dock">
+    <div id="chapters" class="chapters" role="tablist" aria-label="Cinema chapters"></div>
+    <div id="timeline" class="timeline" role="slider" aria-label="Movie timeline" tabindex="0">
+      <div id="progress" class="timeline-fill"></div>
+    </div>
+    <div class="hint">
+      Drag to orbit &middot; Scroll to zoom &middot; Keys: <kbd>Space</kbd> play &middot; <kbd>1–6</kbd> heroes &middot; <kbd>R</kbd> intro &middot; <kbd>C</kbd> camera &middot; <kbd>L</kbd> bars
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
