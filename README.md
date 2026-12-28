@@ -29,6 +29,17 @@ Open `http://localhost:8000`.
 - Drag to orbit, scroll to zoom
 - Keys: `Space` play/pause · `1`–`6` focus hero · `R` replay intro · `C` Cinema/Free cam · `L` toggle letterbox bars
 
+### Deploy on Render
+
+This repository includes a ready-to-use [`render.yaml`](render.yaml) blueprint and [`requirements.txt`](requirements.txt).
+
+1. Go to [Render Blueprint Deploy](https://render.com/deploy?repo=https://github.com/abhijithss0666-ops/projects) (or **New → Blueprint** on Render).
+2. Select `abhijithss0666-ops/projects` and click **Apply**.
+3. Render automatically installs `requirements.txt` and starts:
+   ```text
+   python -m cinema.server --host 0.0.0.0 --port $PORT
+   ```
+
 ### Run `project 2.py` CLI Renderer
 ```powershell
 python "project 2.py" bouquet --still 0.5 2.0
